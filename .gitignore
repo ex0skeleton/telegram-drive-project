@@ -1,0 +1,29 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local SDK & machine paths
+local.properties
+
+# Keystores & signing secrets (NEVER commit)
+keystore/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Packaged binaries
+*.apk
+*.aab
+*.apks
+
+# IDE & OS files
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
